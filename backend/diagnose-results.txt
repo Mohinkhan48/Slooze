@@ -1,0 +1,83 @@
+--- USERS ---
+[
+  {
+    "id": 7,
+    "name": "Admin India",
+    "role": "ADMIN",
+    "country": "INDIA"
+  },
+  {
+    "id": 8,
+    "name": "Manager USA",
+    "role": "MANAGER",
+    "country": "USA"
+  },
+  {
+    "id": 9,
+    "name": "Member India",
+    "role": "MEMBER",
+    "country": "INDIA"
+  },
+  {
+    "id": 10,
+    "name": "Guest",
+    "role": "MEMBER",
+    "country": "INDIA"
+  }
+]
+
+--- RESTAURANTS ---
+[
+  {
+    "id": 5,
+    "name": "Indian Spice",
+    "country": "INDIA"
+  },
+  {
+    "id": 6,
+    "name": "Burger House",
+    "country": "USA"
+  }
+]
+
+--- ORDERS (Recently created) ---
+[
+  {
+    "id": 2,
+    "status": "PENDING",
+    "amount": 38.98,
+    "userId": 10,
+    "restaurantId": 5,
+    "createdAt": "2026-02-24T11:20:55.380Z",
+    "user": {
+      "id": 10,
+      "name": "Guest",
+      "role": "MEMBER",
+      "country": "INDIA"
+    },
+    "restaurant": {
+      "id": 5,
+      "name": "Indian Spice",
+      "country": "INDIA"
+    }
+  },
+  {
+    "id": 1,
+    "status": "COMPLETED",
+    "amount": 31.98,
+    "userId": 10,
+    "restaurantId": 5,
+    "createdAt": "2026-02-24T11:13:08.668Z",
+    "user": {
+      "id": 10,
+      "name": "Guest",
+      "role": "MEMBER",
+      "country": "INDIA"
+    },
+    "restaurant": {
+      "id": 5,
+      "name": "Indian Spice",
+      "country": "INDIA"
+    }
+  }
+]
